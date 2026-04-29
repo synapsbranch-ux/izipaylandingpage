@@ -1,0 +1,92 @@
+
+> izipay-landing@0.1.0 dev
+> next dev
+
+▲ Next.js 16.2.4 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://169.254.241.89:3000
+✓ Ready in 1672ms
+Creating turbopack project {
+  dir: 'C:\\Users\\dace\\Desktop\\workspace\\university\\ent4900part2\\soutenance\\landingpage\\izipay-landing',
+  testMode: true
+}
+
+○ Compiling / ...
+ GET / 200 in 18.9s (next.js: 12.4s, application-code: 6.5s)
+ GET / 200 in 9.1s (next.js: 3.8s, application-code: 5.3s)
+ GET /sw.js 404 in 3.2s (next.js: 2.8s, application-code: 394ms)
+ GET / 404 in 1546ms (next.js: 161ms, application-code: 1385ms)
+ GET / 404 in 1519ms (next.js: 268ms, application-code: 1251ms)
+ GET / 404 in 515ms (next.js: 372ms, application-code: 142ms)
+ GET / 404 in 534ms (next.js: 203ms, application-code: 330ms)
+ GET / 404 in 1414ms (next.js: 86ms, application-code: 1328ms)
+ GET / 404 in 529ms (next.js: 283ms, application-code: 246ms)
+ GET / 404 in 1023ms (next.js: 569ms, application-code: 453ms)
+ GET / 404 in 967ms (next.js: 759ms, application-code: 208ms)
+ GET / 404 in 1926ms (next.js: 363ms, application-code: 1563ms)
+ GET / 404 in 995ms (next.js: 662ms, application-code: 333ms)
+ GET / 404 in 2.2s (next.js: 255ms, application-code: 1917ms)
+ GET / 404 in 1562ms (next.js: 81ms, application-code: 1481ms)
+ GET /sw.js 404 in 284ms (next.js: 55ms, application-code: 229ms)
+✓ Compiled in 493ms
+ GET / 200 in 2.6s (next.js: 952ms, application-code: 1670ms)
+ GET / 200 in 1733ms (next.js: 190ms, application-code: 1543ms)
+ GET / 200 in 1740ms (next.js: 293ms, application-code: 1448ms)
+ GET / 200 in 2.4s (next.js: 31ms, application-code: 2.4s)
+ GET / 200 in 2.4s (next.js: 116ms, application-code: 2.3s)
+ GET / 200 in 2.4s (next.js: 212ms, application-code: 2.2s)
+ GET / 200 in 2.4s (next.js: 644ms, application-code: 1789ms)
+ GET / 200 in 2.5s (next.js: 495ms, application-code: 1965ms)
+ GET / 200 in 2.1s (next.js: 31ms, application-code: 2.1s)
+ GET / 200 in 2.1s (next.js: 146ms, application-code: 1995ms)
+ GET / 200 in 2.1s (next.js: 254ms, application-code: 1885ms)
+ GET / 200 in 820ms (next.js: 219ms, application-code: 600ms)
+ GET / 200 in 831ms (next.js: 45ms, application-code: 785ms)
+ GET / 200 in 2.1s (next.js: 46ms, application-code: 2.0s)
+ GET / 200 in 2.5s (next.js: 367ms, application-code: 2.2s)
+ GET / 200 in 294ms (next.js: 168ms, application-code: 126ms)
+ GET / 200 in 2.2s (next.js: 199ms, application-code: 1993ms)
+ GET / 200 in 298ms (next.js: 48ms, application-code: 250ms)
+ GET / 200 in 2.3s (next.js: 31ms, application-code: 2.3s)
+ GET / 200 in 1327ms (next.js: 306ms, application-code: 1021ms)
+ GET /sw.js 404 in 875ms (next.js: 127ms, application-code: 748ms)
+✓ Compiled in 402ms
+✓ Compiled in 191ms
+ GET / 200 in 461ms (next.js: 299ms, application-code: 162ms)
+ GET / 200 in 136ms (next.js: 50ms, application-code: 86ms)
+ GET / 200 in 314ms (next.js: 7ms, application-code: 307ms)
+ GET /sw.js 404 in 135ms (next.js: 27ms, application-code: 108ms)
+✓ Compiled in 204ms
+ GET / 200 in 459ms (next.js: 258ms, application-code: 201ms)
+ GET / 200 in 189ms (next.js: 61ms, application-code: 128ms)
+✓ Compiled in 214ms
+ GET / 500 in 1921ms (next.js: 693ms, application-code: 1228ms)
+ GET / 500 in 2.0s (next.js: 1370ms, application-code: 630ms)
+ GET /sw.js 404 in 219ms (next.js: 44ms, application-code: 175ms)
+✓ Compiled in 473ms
+ GET / 200 in 2000ms (next.js: 401ms, application-code: 1599ms)
+ GET / 200 in 819ms (next.js: 88ms, application-code: 731ms)
+✓ Compiled in 333ms
+ GET /sw.js 404 in 846ms (next.js: 455ms, application-code: 391ms)
+ GET / 200 in 644ms (next.js: 495ms, application-code: 148ms)
+ GET / 200 in 304ms (next.js: 8ms, application-code: 295ms)
+✓ Compiled in 261ms
+ GET / 200 in 642ms (next.js: 408ms, application-code: 234ms)
+ GET / 200 in 299ms (next.js: 88ms, application-code: 210ms)
+✓ Compiled in 250ms
+ GET / 200 in 974ms (next.js: 378ms, application-code: 596ms)
+ GET / 200 in 308ms (next.js: 108ms, application-code: 201ms)
+✓ Compiled in 152ms
+ GET / 200 in 603ms (next.js: 302ms, application-code: 300ms)
+ GET / 200 in 187ms (next.js: 14ms, application-code: 173ms)
+✓ Compiled in 144ms
+ GET / 200 in 542ms (next.js: 251ms, application-code: 291ms)
+ GET / 200 in 165ms (next.js: 15ms, application-code: 150ms)
+✓ Compiled in 156ms
+ GET / 200 in 582ms (next.js: 338ms, application-code: 243ms)
+ GET / 200 in 583ms (next.js: 437ms, application-code: 146ms)
+✓ Compiled in 479ms
+✓ Compiled in 183ms
+ GET / 200 in 436ms (next.js: 239ms, application-code: 198ms)
+ GET / 200 in 103ms (next.js: 15ms, application-code: 88ms)
+✓ Compiled in 195ms

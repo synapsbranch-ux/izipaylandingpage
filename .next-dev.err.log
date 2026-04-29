@@ -1,0 +1,47 @@
+[browser] Image with src "/assets/moncash.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/assets/natcash.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/assets/visa-logo-visa-icon-transparent-free-png.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/assets/Mastercard-logo.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/assets/moncash.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/assets/natcash.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/assets/visa-logo-visa-icon-transparent-free-png.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/assets/Mastercard-logo.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/assets/hero-fintech-dashboard-checkout-izipay-ayiti-peyem-unified-payment-gateway-haiti.png" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
+[browser] Uncaught ReferenceError: railTrack is not defined
+    at Home (src/app/page.tsx:376:18)
+  374 |             <div className="rail-strip">
+  375 |               <div className="rail-track">
+> 376 |                 {railTrack.map((item, index) => (
+      |                  ^
+  377 |                   <div key={`${item.label}-${index}`} className="rail-item">
+  378 |                     {item.icon ? (
+  379 |                       <Image src={item.icon} alt={item.label} width={72} height={24} clas...
+⚠ Fast Refresh had to perform a full reload due to a runtime error.
+⚠ Fast Refresh had to perform a full reload due to a runtime error.
+⨯ ReferenceError: railTrack is not defined
+    at Home (src\app\page.tsx:375:18)
+  373 |             <div className="rail-strip">
+  374 |               <div className="rail-track">
+> 375 |                 {railTrack.map((item, index) => (
+      |                  ^
+  376 |                   <div key={`${item.label}-${index}`} className="rail-item">
+  377 |                     {item.icon ? (
+  378 |                       <Image src={item.icon} alt={item.label} width={72} height={24} clas... {
+  digest: '3576695681'
+}
+⨯ ReferenceError: railTrack is not defined
+    at Home (src\app\page.tsx:375:18)
+  373 |             <div className="rail-strip">
+  374 |               <div className="rail-track">
+> 375 |                 {railTrack.map((item, index) => (
+      |                  ^
+  376 |                   <div key={`${item.label}-${index}`} className="rail-item">
+  377 |                     {item.icon ? (
+  378 |                       <Image src={item.icon} alt={item.label} width={72} height={24} clas... {
+  digest: '3576695681'
+}
+⚠ Fast Refresh had to perform a full reload due to a runtime error.
+⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[browser] Image with src "/assets/hero-fintech-dashboard-checkout-izipay-ayiti-peyem-unified-payment-gateway-haiti.png" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
